@@ -1,0 +1,17 @@
+/* src/index.css - Minimal code to prevent conflicts */
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  /* Removed all layout rules like display: flex or min-height: 100vh; */
+}
+
+/* You can remove everything else (h1, a, button styles, and @media blocks) */
